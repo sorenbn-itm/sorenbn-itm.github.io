@@ -47368,9 +47368,9 @@
       "mapNumber": 612,
       "source": "game",
       "sourceUrl": "https://kindahardgolf.com/",
-      "fetchedAt": "2026-12-05T13:26:44.614Z",
+      "fetchedAt": "2026-12-05T19:26:12.347Z",
       "par": 15,
-      "averageScore": 15.209108057127459,
+      "averageScore": 15.176145693387072,
       "percentFinished": 88,
       "minScore": 4,
       "maxScore": 210,
@@ -47393,7 +47393,7 @@
         },
         "5": {
           "first": 1,
-          "repeat": 3
+          "repeat": 2
         },
         "6": {
           "first": 2,
@@ -47404,7 +47404,7 @@
           "repeat": 13
         },
         "8": {
-          "first": 7,
+          "first": 8,
           "repeat": 19
         },
         "9": {
@@ -47416,19 +47416,19 @@
           "repeat": 32
         },
         "11": {
-          "first": 22,
+          "first": 23,
           "repeat": 38
         },
         "12": {
-          "first": 28,
-          "repeat": 43
+          "first": 29,
+          "repeat": 44
         },
         "13": {
           "first": 34,
           "repeat": 49
         },
         "14": {
-          "first": 39,
+          "first": 40,
           "repeat": 54
         },
         "15": {
@@ -47441,7 +47441,7 @@
         },
         "17": {
           "first": 56,
-          "repeat": 68
+          "repeat": 67
         },
         "18": {
           "first": 61,
@@ -47472,7 +47472,7 @@
           "repeat": 85
         },
         "25": {
-          "first": 83,
+          "first": 82,
           "repeat": 87
         },
         "26": {
@@ -47496,7 +47496,7 @@
           "repeat": 93
         },
         "31": {
-          "first": 91,
+          "first": 92,
           "repeat": 94
         },
         "32": {
@@ -47569,7 +47569,7 @@
         },
         "49": {
           "first": 99,
-          "repeat": 100
+          "repeat": 99
         },
         "50": {
           "first": 99,
@@ -47580,7 +47580,7 @@
           "repeat": 100
         },
         "52": {
-          "first": 100,
+          "first": 99,
           "repeat": 100
         },
         "53": {
