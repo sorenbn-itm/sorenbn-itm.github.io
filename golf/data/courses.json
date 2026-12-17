@@ -57058,10 +57058,10 @@
       "mapNumber": 623,
       "source": "game",
       "sourceUrl": "https://kindahardgolf.com/",
-      "fetchedAt": "2026-12-16T20:27:40.638Z",
+      "fetchedAt": "2026-12-17T03:25:51.025Z",
       "par": 27,
-      "averageScore": 27.179253567508233,
-      "percentFinished": 73,
+      "averageScore": 27.347987884032886,
+      "percentFinished": 72,
       "minScore": 3,
       "maxScore": 397,
       "percentiles": {
@@ -57130,75 +57130,75 @@
           "repeat": 15
         },
         "17": {
-          "first": 12,
+          "first": 11,
           "repeat": 19
         },
         "18": {
-          "first": 16,
-          "repeat": 24
+          "first": 15,
+          "repeat": 23
         },
         "19": {
-          "first": 21,
+          "first": 20,
           "repeat": 28
         },
         "20": {
-          "first": 25,
+          "first": 24,
           "repeat": 33
         },
         "21": {
-          "first": 30,
+          "first": 29,
           "repeat": 38
         },
         "22": {
-          "first": 34,
+          "first": 33,
           "repeat": 42
         },
         "23": {
-          "first": 39,
-          "repeat": 47
+          "first": 38,
+          "repeat": 46
         },
         "24": {
-          "first": 43,
-          "repeat": 51
+          "first": 42,
+          "repeat": 50
         },
         "25": {
-          "first": 48,
+          "first": 47,
           "repeat": 54
         },
         "26": {
-          "first": 52,
+          "first": 51,
           "repeat": 58
         },
         "27": {
-          "first": 55,
+          "first": 54,
           "repeat": 61
         },
         "28": {
-          "first": 58,
+          "first": 57,
           "repeat": 64
         },
         "29": {
-          "first": 62,
-          "repeat": 67
+          "first": 61,
+          "repeat": 66
         },
         "30": {
-          "first": 65,
-          "repeat": 70
+          "first": 64,
+          "repeat": 69
         },
         "31": {
-          "first": 67,
+          "first": 66,
           "repeat": 72
         },
         "32": {
-          "first": 70,
-          "repeat": 75
+          "first": 69,
+          "repeat": 74
         },
         "33": {
           "first": 72,
-          "repeat": 77
+          "repeat": 76
         },
         "34": {
-          "first": 74,
+          "first": 73,
           "repeat": 78
         },
         "35": {
@@ -57207,10 +57207,10 @@
         },
         "36": {
           "first": 78,
-          "repeat": 82
+          "repeat": 81
         },
         "37": {
-          "first": 80,
+          "first": 79,
           "repeat": 83
         },
         "38": {
@@ -57218,20 +57218,20 @@
           "repeat": 84
         },
         "39": {
-          "first": 83,
+          "first": 82,
           "repeat": 85
         },
         "40": {
+          "first": 83,
+          "repeat": 86
+        },
+        "41": {
           "first": 84,
           "repeat": 87
         },
-        "41": {
-          "first": 85,
-          "repeat": 88
-        },
         "42": {
           "first": 86,
-          "repeat": 89
+          "repeat": 88
         },
         "43": {
           "first": 87,
@@ -57246,23 +57246,23 @@
           "repeat": 91
         },
         "46": {
-          "first": 90,
-          "repeat": 92
+          "first": 89,
+          "repeat": 91
         },
         "47": {
-          "first": 91,
+          "first": 90,
           "repeat": 92
         },
         "48": {
           "first": 91,
-          "repeat": 93
+          "repeat": 92
         },
         "49": {
           "first": 92,
           "repeat": 93
         },
         "50": {
-          "first": 93,
+          "first": 92,
           "repeat": 94
         },
         "51": {
@@ -57270,8 +57270,8 @@
           "repeat": 94
         },
         "52": {
-          "first": 94,
-          "repeat": 95
+          "first": 93,
+          "repeat": 94
         },
         "53": {
           "first": 94,
@@ -57282,15 +57282,15 @@
           "repeat": 95
         },
         "55": {
-          "first": 95,
-          "repeat": 96
+          "first": 94,
+          "repeat": 95
         },
         "56": {
           "first": 95,
           "repeat": 96
         },
         "57": {
-          "first": 96,
+          "first": 95,
           "repeat": 96
         },
         "58": {
@@ -57306,7 +57306,7 @@
           "repeat": 97
         },
         "61": {
-          "first": 97,
+          "first": 96,
           "repeat": 97
         },
         "62": {
@@ -57315,7 +57315,7 @@
         },
         "63": {
           "first": 97,
-          "repeat": 98
+          "repeat": 97
         },
         "64": {
           "first": 97,
@@ -57330,7 +57330,7 @@
           "repeat": 98
         },
         "67": {
-          "first": 98,
+          "first": 97,
           "repeat": 98
         },
         "68": {
@@ -57343,7 +57343,7 @@
         },
         "70": {
           "first": 98,
-          "repeat": 99
+          "repeat": 98
         },
         "71": {
           "first": 98,
@@ -57395,14 +57395,14 @@
         },
         "83": {
           "first": 99,
-          "repeat": 100
+          "repeat": 99
         },
         "84": {
-          "first": 100,
+          "first": 99,
           "repeat": 100
         },
         "85": {
-          "first": 100,
+          "first": 99,
           "repeat": 100
         },
         "86": {
