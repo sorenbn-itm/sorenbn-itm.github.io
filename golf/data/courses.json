@@ -59310,10 +59310,10 @@
       "mapNumber": 625,
       "source": "game",
       "sourceUrl": "https://kindahardgolf.com/",
-      "fetchedAt": "2026-12-18T16:56:09.895Z",
+      "fetchedAt": "2026-12-18T21:20:05.964Z",
       "par": 19,
-      "averageScore": 18.603545301069218,
-      "percentFinished": 80,
+      "averageScore": 18.716935398882917,
+      "percentFinished": 79,
       "minScore": 4,
       "maxScore": 349,
       "percentiles": {
@@ -59347,10 +59347,10 @@
         },
         "8": {
           "first": 1,
-          "repeat": 5
+          "repeat": 4
         },
         "9": {
-          "first": 3,
+          "first": 2,
           "repeat": 8
         },
         "10": {
@@ -59358,23 +59358,23 @@
           "repeat": 12
         },
         "11": {
-          "first": 9,
-          "repeat": 17
+          "first": 8,
+          "repeat": 16
         },
         "12": {
           "first": 13,
-          "repeat": 22
+          "repeat": 21
         },
         "13": {
-          "first": 19,
+          "first": 18,
           "repeat": 28
         },
         "14": {
-          "first": 25,
-          "repeat": 34
+          "first": 24,
+          "repeat": 33
         },
         "15": {
-          "first": 31,
+          "first": 30,
           "repeat": 40
         },
         "16": {
@@ -59391,7 +59391,7 @@
         },
         "19": {
           "first": 53,
-          "repeat": 60
+          "repeat": 61
         },
         "20": {
           "first": 58,
@@ -59410,7 +59410,7 @@
           "repeat": 75
         },
         "24": {
-          "first": 75,
+          "first": 74,
           "repeat": 78
         },
         "25": {
@@ -59426,20 +59426,20 @@
           "repeat": 85
         },
         "28": {
-          "first": 85,
-          "repeat": 87
+          "first": 84,
+          "repeat": 86
         },
         "29": {
           "first": 86,
           "repeat": 88
         },
         "30": {
-          "first": 88,
+          "first": 87,
           "repeat": 89
         },
         "31": {
           "first": 89,
-          "repeat": 91
+          "repeat": 90
         },
         "32": {
           "first": 90,
@@ -59450,7 +59450,7 @@
           "repeat": 93
         },
         "34": {
-          "first": 93,
+          "first": 92,
           "repeat": 94
         },
         "35": {
@@ -59462,35 +59462,35 @@
           "repeat": 95
         },
         "37": {
-          "first": 95,
-          "repeat": 96
+          "first": 94,
+          "repeat": 95
         },
         "38": {
-          "first": 96,
+          "first": 95,
           "repeat": 96
         },
         "39": {
           "first": 96,
-          "repeat": 97
+          "repeat": 96
         },
         "40": {
-          "first": 97,
+          "first": 96,
           "repeat": 97
         },
         "41": {
-          "first": 97,
+          "first": 96,
           "repeat": 97
         },
         "42": {
           "first": 97,
-          "repeat": 98
+          "repeat": 97
         },
         "43": {
           "first": 97,
           "repeat": 98
         },
         "44": {
-          "first": 98,
+          "first": 97,
           "repeat": 98
         },
         "45": {
@@ -59499,14 +59499,14 @@
         },
         "46": {
           "first": 98,
-          "repeat": 99
+          "repeat": 98
         },
         "47": {
           "first": 98,
           "repeat": 99
         },
         "48": {
-          "first": 99,
+          "first": 98,
           "repeat": 99
         },
         "49": {
@@ -59523,22 +59523,22 @@
         },
         "52": {
           "first": 99,
-          "repeat": 100
+          "repeat": 99
         },
         "53": {
           "first": 99,
           "repeat": 100
         },
         "54": {
-          "first": 100,
+          "first": 99,
           "repeat": 100
         },
         "55": {
-          "first": 100,
+          "first": 99,
           "repeat": 100
         },
         "56": {
-          "first": 100,
+          "first": 99,
           "repeat": 100
         },
         "57": {
