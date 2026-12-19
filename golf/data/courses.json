@@ -59310,9 +59310,9 @@
       "mapNumber": 625,
       "source": "game",
       "sourceUrl": "https://kindahardgolf.com/",
-      "fetchedAt": "2026-12-18T21:20:05.964Z",
+      "fetchedAt": "2026-12-19T02:25:05.635Z",
       "par": 19,
-      "averageScore": 18.716935398882917,
+      "averageScore": 18.83513097072419,
       "percentFinished": 79,
       "minScore": 4,
       "maxScore": 349,
@@ -59347,7 +59347,7 @@
         },
         "8": {
           "first": 1,
-          "repeat": 4
+          "repeat": 5
         },
         "9": {
           "first": 2,
@@ -59362,12 +59362,12 @@
           "repeat": 16
         },
         "12": {
-          "first": 13,
+          "first": 12,
           "repeat": 21
         },
         "13": {
           "first": 18,
-          "repeat": 28
+          "repeat": 27
         },
         "14": {
           "first": 24,
@@ -59375,91 +59375,91 @@
         },
         "15": {
           "first": 30,
-          "repeat": 40
+          "repeat": 39
         },
         "16": {
-          "first": 37,
-          "repeat": 46
+          "first": 36,
+          "repeat": 45
         },
         "17": {
-          "first": 42,
-          "repeat": 51
+          "first": 41,
+          "repeat": 50
         },
         "18": {
-          "first": 48,
-          "repeat": 56
+          "first": 47,
+          "repeat": 55
         },
         "19": {
-          "first": 53,
-          "repeat": 61
+          "first": 52,
+          "repeat": 60
         },
         "20": {
           "first": 58,
-          "repeat": 65
+          "repeat": 64
         },
         "21": {
-          "first": 63,
-          "repeat": 69
+          "first": 62,
+          "repeat": 68
         },
         "22": {
-          "first": 67,
-          "repeat": 72
+          "first": 66,
+          "repeat": 71
         },
         "23": {
-          "first": 71,
+          "first": 70,
           "repeat": 75
         },
         "24": {
-          "first": 74,
+          "first": 73,
           "repeat": 78
         },
         "25": {
-          "first": 77,
-          "repeat": 81
+          "first": 76,
+          "repeat": 80
         },
         "26": {
-          "first": 80,
-          "repeat": 83
+          "first": 79,
+          "repeat": 82
         },
         "27": {
-          "first": 82,
-          "repeat": 85
+          "first": 81,
+          "repeat": 84
         },
         "28": {
-          "first": 84,
+          "first": 83,
           "repeat": 86
         },
         "29": {
-          "first": 86,
-          "repeat": 88
+          "first": 85,
+          "repeat": 87
         },
         "30": {
           "first": 87,
           "repeat": 89
         },
         "31": {
-          "first": 89,
+          "first": 88,
           "repeat": 90
         },
         "32": {
-          "first": 90,
-          "repeat": 92
+          "first": 89,
+          "repeat": 91
         },
         "33": {
           "first": 91,
-          "repeat": 93
+          "repeat": 92
         },
         "34": {
           "first": 92,
-          "repeat": 94
+          "repeat": 93
         },
         "35": {
           "first": 93,
           "repeat": 94
         },
         "36": {
-          "first": 94,
-          "repeat": 95
+          "first": 93,
+          "repeat": 94
         },
         "37": {
           "first": 94,
@@ -59470,7 +59470,7 @@
           "repeat": 96
         },
         "39": {
-          "first": 96,
+          "first": 95,
           "repeat": 96
         },
         "40": {
@@ -59487,14 +59487,14 @@
         },
         "43": {
           "first": 97,
-          "repeat": 98
+          "repeat": 97
         },
         "44": {
           "first": 97,
           "repeat": 98
         },
         "45": {
-          "first": 98,
+          "first": 97,
           "repeat": 98
         },
         "46": {
@@ -59527,7 +59527,7 @@
         },
         "53": {
           "first": 99,
-          "repeat": 100
+          "repeat": 99
         },
         "54": {
           "first": 99,
