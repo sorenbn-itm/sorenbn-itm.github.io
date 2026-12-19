@@ -60714,6 +60714,1200 @@
           "repeat": 100
         }
       }
+    },
+    {
+      "courseDate": "2026-12-19",
+      "mapNumber": 626,
+      "source": "game",
+      "sourceUrl": "https://kindahardgolf.com/",
+      "fetchedAt": "2026-12-19T10:09:54.545Z",
+      "par": 38,
+      "averageScore": 37.81315789473684,
+      "percentFinished": 67,
+      "minScore": 3,
+      "maxScore": 295,
+      "percentiles": {
+        "1": {
+          "first": 0,
+          "repeat": 0
+        },
+        "2": {
+          "first": 0,
+          "repeat": 0
+        },
+        "3": {
+          "first": 0,
+          "repeat": 0
+        },
+        "4": {
+          "first": 0,
+          "repeat": 1
+        },
+        "5": {
+          "first": 0,
+          "repeat": 1
+        },
+        "6": {
+          "first": 1,
+          "repeat": 2
+        },
+        "7": {
+          "first": 1,
+          "repeat": 4
+        },
+        "8": {
+          "first": 1,
+          "repeat": 5
+        },
+        "9": {
+          "first": 1,
+          "repeat": 8
+        },
+        "10": {
+          "first": 2,
+          "repeat": 10
+        },
+        "11": {
+          "first": 2,
+          "repeat": 12
+        },
+        "12": {
+          "first": 3,
+          "repeat": 14
+        },
+        "13": {
+          "first": 4,
+          "repeat": 16
+        },
+        "14": {
+          "first": 5,
+          "repeat": 18
+        },
+        "15": {
+          "first": 7,
+          "repeat": 20
+        },
+        "16": {
+          "first": 8,
+          "repeat": 22
+        },
+        "17": {
+          "first": 10,
+          "repeat": 24
+        },
+        "18": {
+          "first": 10,
+          "repeat": 25
+        },
+        "19": {
+          "first": 12,
+          "repeat": 27
+        },
+        "20": {
+          "first": 14,
+          "repeat": 29
+        },
+        "21": {
+          "first": 16,
+          "repeat": 31
+        },
+        "22": {
+          "first": 18,
+          "repeat": 33
+        },
+        "23": {
+          "first": 20,
+          "repeat": 35
+        },
+        "24": {
+          "first": 22,
+          "repeat": 37
+        },
+        "25": {
+          "first": 24,
+          "repeat": 38
+        },
+        "26": {
+          "first": 26,
+          "repeat": 40
+        },
+        "27": {
+          "first": 28,
+          "repeat": 42
+        },
+        "28": {
+          "first": 30,
+          "repeat": 44
+        },
+        "29": {
+          "first": 33,
+          "repeat": 46
+        },
+        "30": {
+          "first": 34,
+          "repeat": 48
+        },
+        "31": {
+          "first": 36,
+          "repeat": 49
+        },
+        "32": {
+          "first": 39,
+          "repeat": 51
+        },
+        "33": {
+          "first": 41,
+          "repeat": 53
+        },
+        "34": {
+          "first": 43,
+          "repeat": 54
+        },
+        "35": {
+          "first": 45,
+          "repeat": 56
+        },
+        "36": {
+          "first": 47,
+          "repeat": 58
+        },
+        "37": {
+          "first": 49,
+          "repeat": 60
+        },
+        "38": {
+          "first": 51,
+          "repeat": 62
+        },
+        "39": {
+          "first": 53,
+          "repeat": 63
+        },
+        "40": {
+          "first": 54,
+          "repeat": 64
+        },
+        "41": {
+          "first": 55,
+          "repeat": 65
+        },
+        "42": {
+          "first": 57,
+          "repeat": 67
+        },
+        "43": {
+          "first": 59,
+          "repeat": 68
+        },
+        "44": {
+          "first": 60,
+          "repeat": 69
+        },
+        "45": {
+          "first": 61,
+          "repeat": 70
+        },
+        "46": {
+          "first": 62,
+          "repeat": 71
+        },
+        "47": {
+          "first": 64,
+          "repeat": 72
+        },
+        "48": {
+          "first": 65,
+          "repeat": 74
+        },
+        "49": {
+          "first": 67,
+          "repeat": 75
+        },
+        "50": {
+          "first": 69,
+          "repeat": 76
+        },
+        "51": {
+          "first": 70,
+          "repeat": 77
+        },
+        "52": {
+          "first": 71,
+          "repeat": 78
+        },
+        "53": {
+          "first": 72,
+          "repeat": 78
+        },
+        "54": {
+          "first": 73,
+          "repeat": 79
+        },
+        "55": {
+          "first": 74,
+          "repeat": 80
+        },
+        "56": {
+          "first": 75,
+          "repeat": 81
+        },
+        "57": {
+          "first": 76,
+          "repeat": 82
+        },
+        "58": {
+          "first": 77,
+          "repeat": 82
+        },
+        "59": {
+          "first": 77,
+          "repeat": 83
+        },
+        "60": {
+          "first": 79,
+          "repeat": 84
+        },
+        "61": {
+          "first": 80,
+          "repeat": 85
+        },
+        "62": {
+          "first": 81,
+          "repeat": 85
+        },
+        "63": {
+          "first": 81,
+          "repeat": 86
+        },
+        "64": {
+          "first": 81,
+          "repeat": 86
+        },
+        "65": {
+          "first": 82,
+          "repeat": 87
+        },
+        "66": {
+          "first": 83,
+          "repeat": 87
+        },
+        "67": {
+          "first": 83,
+          "repeat": 87
+        },
+        "68": {
+          "first": 84,
+          "repeat": 88
+        },
+        "69": {
+          "first": 85,
+          "repeat": 88
+        },
+        "70": {
+          "first": 86,
+          "repeat": 89
+        },
+        "71": {
+          "first": 87,
+          "repeat": 90
+        },
+        "72": {
+          "first": 87,
+          "repeat": 90
+        },
+        "73": {
+          "first": 87,
+          "repeat": 91
+        },
+        "74": {
+          "first": 88,
+          "repeat": 91
+        },
+        "75": {
+          "first": 88,
+          "repeat": 91
+        },
+        "76": {
+          "first": 88,
+          "repeat": 91
+        },
+        "77": {
+          "first": 89,
+          "repeat": 91
+        },
+        "78": {
+          "first": 89,
+          "repeat": 92
+        },
+        "79": {
+          "first": 89,
+          "repeat": 92
+        },
+        "80": {
+          "first": 90,
+          "repeat": 92
+        },
+        "81": {
+          "first": 90,
+          "repeat": 93
+        },
+        "82": {
+          "first": 90,
+          "repeat": 93
+        },
+        "83": {
+          "first": 91,
+          "repeat": 93
+        },
+        "84": {
+          "first": 91,
+          "repeat": 94
+        },
+        "85": {
+          "first": 92,
+          "repeat": 94
+        },
+        "86": {
+          "first": 92,
+          "repeat": 94
+        },
+        "87": {
+          "first": 92,
+          "repeat": 94
+        },
+        "88": {
+          "first": 92,
+          "repeat": 94
+        },
+        "89": {
+          "first": 93,
+          "repeat": 95
+        },
+        "90": {
+          "first": 93,
+          "repeat": 95
+        },
+        "91": {
+          "first": 93,
+          "repeat": 95
+        },
+        "92": {
+          "first": 94,
+          "repeat": 95
+        },
+        "93": {
+          "first": 94,
+          "repeat": 96
+        },
+        "94": {
+          "first": 94,
+          "repeat": 96
+        },
+        "95": {
+          "first": 94,
+          "repeat": 96
+        },
+        "96": {
+          "first": 95,
+          "repeat": 96
+        },
+        "97": {
+          "first": 95,
+          "repeat": 97
+        },
+        "98": {
+          "first": 96,
+          "repeat": 97
+        },
+        "99": {
+          "first": 96,
+          "repeat": 97
+        },
+        "100": {
+          "first": 96,
+          "repeat": 97
+        },
+        "101": {
+          "first": 96,
+          "repeat": 97
+        },
+        "102": {
+          "first": 96,
+          "repeat": 97
+        },
+        "103": {
+          "first": 96,
+          "repeat": 97
+        },
+        "104": {
+          "first": 96,
+          "repeat": 97
+        },
+        "105": {
+          "first": 97,
+          "repeat": 97
+        },
+        "106": {
+          "first": 97,
+          "repeat": 97
+        },
+        "107": {
+          "first": 97,
+          "repeat": 97
+        },
+        "108": {
+          "first": 97,
+          "repeat": 98
+        },
+        "109": {
+          "first": 97,
+          "repeat": 98
+        },
+        "110": {
+          "first": 97,
+          "repeat": 98
+        },
+        "111": {
+          "first": 97,
+          "repeat": 98
+        },
+        "112": {
+          "first": 97,
+          "repeat": 98
+        },
+        "113": {
+          "first": 97,
+          "repeat": 98
+        },
+        "114": {
+          "first": 97,
+          "repeat": 98
+        },
+        "115": {
+          "first": 98,
+          "repeat": 98
+        },
+        "116": {
+          "first": 98,
+          "repeat": 98
+        },
+        "117": {
+          "first": 98,
+          "repeat": 98
+        },
+        "118": {
+          "first": 98,
+          "repeat": 98
+        },
+        "119": {
+          "first": 98,
+          "repeat": 98
+        },
+        "120": {
+          "first": 98,
+          "repeat": 98
+        },
+        "121": {
+          "first": 98,
+          "repeat": 99
+        },
+        "122": {
+          "first": 98,
+          "repeat": 99
+        },
+        "123": {
+          "first": 98,
+          "repeat": 99
+        },
+        "124": {
+          "first": 98,
+          "repeat": 99
+        },
+        "125": {
+          "first": 98,
+          "repeat": 99
+        },
+        "126": {
+          "first": 98,
+          "repeat": 99
+        },
+        "127": {
+          "first": 99,
+          "repeat": 99
+        },
+        "128": {
+          "first": 99,
+          "repeat": 99
+        },
+        "129": {
+          "first": 99,
+          "repeat": 99
+        },
+        "130": {
+          "first": 99,
+          "repeat": 99
+        },
+        "131": {
+          "first": 99,
+          "repeat": 99
+        },
+        "132": {
+          "first": 99,
+          "repeat": 99
+        },
+        "133": {
+          "first": 99,
+          "repeat": 99
+        },
+        "134": {
+          "first": 99,
+          "repeat": 99
+        },
+        "135": {
+          "first": 99,
+          "repeat": 99
+        },
+        "136": {
+          "first": 99,
+          "repeat": 99
+        },
+        "137": {
+          "first": 99,
+          "repeat": 99
+        },
+        "138": {
+          "first": 99,
+          "repeat": 99
+        },
+        "139": {
+          "first": 99,
+          "repeat": 99
+        },
+        "140": {
+          "first": 99,
+          "repeat": 99
+        },
+        "141": {
+          "first": 99,
+          "repeat": 99
+        },
+        "142": {
+          "first": 99,
+          "repeat": 99
+        },
+        "143": {
+          "first": 99,
+          "repeat": 99
+        },
+        "144": {
+          "first": 99,
+          "repeat": 99
+        },
+        "145": {
+          "first": 99,
+          "repeat": 99
+        },
+        "146": {
+          "first": 99,
+          "repeat": 99
+        },
+        "147": {
+          "first": 99,
+          "repeat": 99
+        },
+        "148": {
+          "first": 99,
+          "repeat": 100
+        },
+        "149": {
+          "first": 99,
+          "repeat": 100
+        },
+        "150": {
+          "first": 100,
+          "repeat": 100
+        },
+        "151": {
+          "first": 100,
+          "repeat": 100
+        },
+        "152": {
+          "first": 100,
+          "repeat": 100
+        },
+        "153": {
+          "first": 100,
+          "repeat": 100
+        },
+        "154": {
+          "first": 100,
+          "repeat": 100
+        },
+        "155": {
+          "first": 100,
+          "repeat": 100
+        },
+        "156": {
+          "first": 100,
+          "repeat": 100
+        },
+        "157": {
+          "first": 100,
+          "repeat": 100
+        },
+        "158": {
+          "first": 100,
+          "repeat": 100
+        },
+        "159": {
+          "first": 100,
+          "repeat": 100
+        },
+        "160": {
+          "first": 100,
+          "repeat": 100
+        },
+        "161": {
+          "first": 100,
+          "repeat": 100
+        },
+        "162": {
+          "first": 100,
+          "repeat": 100
+        },
+        "163": {
+          "first": 100,
+          "repeat": 100
+        },
+        "164": {
+          "first": 100,
+          "repeat": 100
+        },
+        "165": {
+          "first": 100,
+          "repeat": 100
+        },
+        "166": {
+          "first": 100,
+          "repeat": 100
+        },
+        "167": {
+          "first": 100,
+          "repeat": 100
+        },
+        "168": {
+          "first": 100,
+          "repeat": 100
+        },
+        "169": {
+          "first": 100,
+          "repeat": 100
+        },
+        "170": {
+          "first": 100,
+          "repeat": 100
+        },
+        "171": {
+          "first": 100,
+          "repeat": 100
+        },
+        "172": {
+          "first": 100,
+          "repeat": 100
+        },
+        "173": {
+          "first": 100,
+          "repeat": 100
+        },
+        "174": {
+          "first": 100,
+          "repeat": 100
+        },
+        "175": {
+          "first": 100,
+          "repeat": 100
+        },
+        "176": {
+          "first": 100,
+          "repeat": 100
+        },
+        "177": {
+          "first": 100,
+          "repeat": 100
+        },
+        "178": {
+          "first": 100,
+          "repeat": 100
+        },
+        "179": {
+          "first": 100,
+          "repeat": 100
+        },
+        "180": {
+          "first": 100,
+          "repeat": 100
+        },
+        "181": {
+          "first": 100,
+          "repeat": 100
+        },
+        "182": {
+          "first": 100,
+          "repeat": 100
+        },
+        "183": {
+          "first": 100,
+          "repeat": 100
+        },
+        "184": {
+          "first": 100,
+          "repeat": 100
+        },
+        "185": {
+          "first": 100,
+          "repeat": 100
+        },
+        "186": {
+          "first": 100,
+          "repeat": 100
+        },
+        "187": {
+          "first": 100,
+          "repeat": 100
+        },
+        "188": {
+          "first": 100,
+          "repeat": 100
+        },
+        "189": {
+          "first": 100,
+          "repeat": 100
+        },
+        "190": {
+          "first": 100,
+          "repeat": 100
+        },
+        "191": {
+          "first": 100,
+          "repeat": 100
+        },
+        "192": {
+          "first": 100,
+          "repeat": 100
+        },
+        "193": {
+          "first": 100,
+          "repeat": 100
+        },
+        "194": {
+          "first": 100,
+          "repeat": 100
+        },
+        "195": {
+          "first": 100,
+          "repeat": 100
+        },
+        "196": {
+          "first": 100,
+          "repeat": 100
+        },
+        "197": {
+          "first": 100,
+          "repeat": 100
+        },
+        "198": {
+          "first": 100,
+          "repeat": 100
+        },
+        "199": {
+          "first": 100,
+          "repeat": 100
+        },
+        "200": {
+          "first": 100,
+          "repeat": 100
+        },
+        "201": {
+          "first": 100,
+          "repeat": 100
+        },
+        "202": {
+          "first": 100,
+          "repeat": 100
+        },
+        "203": {
+          "first": 100,
+          "repeat": 100
+        },
+        "204": {
+          "first": 100,
+          "repeat": 100
+        },
+        "205": {
+          "first": 100,
+          "repeat": 100
+        },
+        "206": {
+          "first": 100,
+          "repeat": 100
+        },
+        "207": {
+          "first": 100,
+          "repeat": 100
+        },
+        "208": {
+          "first": 100,
+          "repeat": 100
+        },
+        "209": {
+          "first": 100,
+          "repeat": 100
+        },
+        "210": {
+          "first": 100,
+          "repeat": 100
+        },
+        "211": {
+          "first": 100,
+          "repeat": 100
+        },
+        "212": {
+          "first": 100,
+          "repeat": 100
+        },
+        "213": {
+          "first": 100,
+          "repeat": 100
+        },
+        "214": {
+          "first": 100,
+          "repeat": 100
+        },
+        "215": {
+          "first": 100,
+          "repeat": 100
+        },
+        "216": {
+          "first": 100,
+          "repeat": 100
+        },
+        "217": {
+          "first": 100,
+          "repeat": 100
+        },
+        "218": {
+          "first": 100,
+          "repeat": 100
+        },
+        "219": {
+          "first": 100,
+          "repeat": 100
+        },
+        "220": {
+          "first": 100,
+          "repeat": 100
+        },
+        "221": {
+          "first": 100,
+          "repeat": 100
+        },
+        "222": {
+          "first": 100,
+          "repeat": 100
+        },
+        "223": {
+          "first": 100,
+          "repeat": 100
+        },
+        "224": {
+          "first": 100,
+          "repeat": 100
+        },
+        "225": {
+          "first": 100,
+          "repeat": 100
+        },
+        "226": {
+          "first": 100,
+          "repeat": 100
+        },
+        "227": {
+          "first": 100,
+          "repeat": 100
+        },
+        "228": {
+          "first": 100,
+          "repeat": 100
+        },
+        "229": {
+          "first": 100,
+          "repeat": 100
+        },
+        "230": {
+          "first": 100,
+          "repeat": 100
+        },
+        "231": {
+          "first": 100,
+          "repeat": 100
+        },
+        "232": {
+          "first": 100,
+          "repeat": 100
+        },
+        "233": {
+          "first": 100,
+          "repeat": 100
+        },
+        "234": {
+          "first": 100,
+          "repeat": 100
+        },
+        "235": {
+          "first": 100,
+          "repeat": 100
+        },
+        "236": {
+          "first": 100,
+          "repeat": 100
+        },
+        "237": {
+          "first": 100,
+          "repeat": 100
+        },
+        "238": {
+          "first": 100,
+          "repeat": 100
+        },
+        "239": {
+          "first": 100,
+          "repeat": 100
+        },
+        "240": {
+          "first": 100,
+          "repeat": 100
+        },
+        "241": {
+          "first": 100,
+          "repeat": 100
+        },
+        "242": {
+          "first": 100,
+          "repeat": 100
+        },
+        "243": {
+          "first": 100,
+          "repeat": 100
+        },
+        "244": {
+          "first": 100,
+          "repeat": 100
+        },
+        "245": {
+          "first": 100,
+          "repeat": 100
+        },
+        "246": {
+          "first": 100,
+          "repeat": 100
+        },
+        "247": {
+          "first": 100,
+          "repeat": 100
+        },
+        "248": {
+          "first": 100,
+          "repeat": 100
+        },
+        "249": {
+          "first": 100,
+          "repeat": 100
+        },
+        "250": {
+          "first": 100,
+          "repeat": 100
+        },
+        "251": {
+          "first": 100,
+          "repeat": 100
+        },
+        "252": {
+          "first": 100,
+          "repeat": 100
+        },
+        "253": {
+          "first": 100,
+          "repeat": 100
+        },
+        "254": {
+          "first": 100,
+          "repeat": 100
+        },
+        "255": {
+          "first": 100,
+          "repeat": 100
+        },
+        "256": {
+          "first": 100,
+          "repeat": 100
+        },
+        "257": {
+          "first": 100,
+          "repeat": 100
+        },
+        "258": {
+          "first": 100,
+          "repeat": 100
+        },
+        "259": {
+          "first": 100,
+          "repeat": 100
+        },
+        "260": {
+          "first": 100,
+          "repeat": 100
+        },
+        "261": {
+          "first": 100,
+          "repeat": 100
+        },
+        "262": {
+          "first": 100,
+          "repeat": 100
+        },
+        "263": {
+          "first": 100,
+          "repeat": 100
+        },
+        "264": {
+          "first": 100,
+          "repeat": 100
+        },
+        "265": {
+          "first": 100,
+          "repeat": 100
+        },
+        "266": {
+          "first": 100,
+          "repeat": 100
+        },
+        "267": {
+          "first": 100,
+          "repeat": 100
+        },
+        "268": {
+          "first": 100,
+          "repeat": 100
+        },
+        "269": {
+          "first": 100,
+          "repeat": 100
+        },
+        "270": {
+          "first": 100,
+          "repeat": 100
+        },
+        "271": {
+          "first": 100,
+          "repeat": 100
+        },
+        "272": {
+          "first": 100,
+          "repeat": 100
+        },
+        "273": {
+          "first": 100,
+          "repeat": 100
+        },
+        "274": {
+          "first": 100,
+          "repeat": 100
+        },
+        "275": {
+          "first": 100,
+          "repeat": 100
+        },
+        "276": {
+          "first": 100,
+          "repeat": 100
+        },
+        "277": {
+          "first": 100,
+          "repeat": 100
+        },
+        "278": {
+          "first": 100,
+          "repeat": 100
+        },
+        "279": {
+          "first": 100,
+          "repeat": 100
+        },
+        "280": {
+          "first": 100,
+          "repeat": 100
+        },
+        "281": {
+          "first": 100,
+          "repeat": 100
+        },
+        "282": {
+          "first": 100,
+          "repeat": 100
+        },
+        "283": {
+          "first": 100,
+          "repeat": 100
+        },
+        "284": {
+          "first": 100,
+          "repeat": 100
+        },
+        "285": {
+          "first": 100,
+          "repeat": 100
+        },
+        "286": {
+          "first": 100,
+          "repeat": 100
+        },
+        "287": {
+          "first": 100,
+          "repeat": 100
+        },
+        "288": {
+          "first": 100,
+          "repeat": 100
+        },
+        "289": {
+          "first": 100,
+          "repeat": 100
+        },
+        "290": {
+          "first": 100,
+          "repeat": 100
+        },
+        "291": {
+          "first": 100,
+          "repeat": 100
+        },
+        "292": {
+          "first": 100,
+          "repeat": 100
+        },
+        "293": {
+          "first": 100,
+          "repeat": 100
+        },
+        "294": {
+          "first": 100,
+          "repeat": 100
+        },
+        "295": {
+          "first": 100,
+          "repeat": 100
+        }
+      }
     }
   ]
 }
